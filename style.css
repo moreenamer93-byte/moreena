@@ -1566,7 +1566,6 @@ header nav a:hover {
     .goal-section {
         width: 94%;
         padding: 1.2rem 0.8rem;
-        min-height: calc(100vh - 6rem);
     }
 
     .goal-section .goal-buttons {
@@ -1812,18 +1811,22 @@ header nav a:hover {
 
 @media (max-width: 48rem) {
 
-    header {
-        height: auto;
-        padding: 0.7rem 1rem;
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: space-between;
-        gap: 0.6rem;
-    }
-
+  header {
+    height: auto;
+    min-height: 4.5rem;
+    padding: 0.6rem 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+   border-radius: 1.2rem;
+   width: 94%;
+   left: 3%;
+}
     header .logo {
-        width: 5.5rem;
-        height: 2.3rem;
+        width: 5rem;
+        height: 2rem;
     }
 
     header nav {
@@ -1934,3 +1937,4 @@ header nav a:hover {
     align-items: center;
     text-align: center;
 }
+  
