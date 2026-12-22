@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOREENA</title>
+    <link rel="stylesheet" href="style.css">
+
+    
+</head>
+
+<body>
+
+    <!-- Hidden Toggles -->
+    <input type="checkbox" id="cart-toggle" class="ui-toggle">
+    <input type="checkbox" id="profile-toggle" class="ui-toggle">
+
+    <!-- Header -->
+    <header>
+
+        <a href="#" class="logo">
+            <img src="photo/logoo.png" alt="MOREENA">
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#products">Menu</a>
+            <a href="#preparation">Preparation</a>
+            <a href="#why">About us</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+
+            <label for="cart-toggle" class="icon-btn" title="Cart">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2S15.9 22 17 22s2-.9 2-2-.9-2-2-2zm-9.84-3.74l.03-.12.9-1.64h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1 1 0 0 0 20 3.5H5.21l-.94-2H1v2h2l3.6 7.59-1.35 2.44C4.52 14.37 5.48 16 7 16h12v-2H7.42z"/>
+                </svg>
+                <span class="cart-badge">0</span>
+            </label>
+
+            <label for="profile-toggle" class="icon-btn" title="Profile">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 12c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm0 2c-3.33 0-10 1.67-10 5v3h20v-3c0-3.33-6.67-5-10-5z"/>
+                </svg>
+            </label>
+
+        </div>
+    </header>
+
+
+    <!-- Login Modal -->
+
+<label for="profile-toggle" class="modal-overlay"></label>
+
+<div class="profile-modal">
+
+    <div class="modal-header">
+        <h3>Welcome Back!</h3>
+        <label for="profile-toggle" class="close-btn">&times;</label>
+    </div>
+
+    <div class="profile-body">
+
+        <p class="profile-sub">Fresh Food, Healthy Mood</p>
+
+        <form class="login-form">
+
+            <input
+                type="text"
+                placeholder="Username or Email"
+                required
+            >
+
+            <input
+                type="password"
+                placeholder="Password"
+                required
+            >
+
+            <a href="#" class="forgot-password">Forgot Password?</a>
+
+            <button type="button" class="login-btn">
+                LOGIN
+            </button>
+
+        </form>
+
+        <p class="create-account">
+            Don't have an account?
+            <a href="#">Create Account</a>
+        </p>
+
+    </div>
+
+</div>
+
+    <!-- Hero Section -->
+
+    <div class="top-banner">
+
+        <video autoplay muted loop playsinline class="background-video">
+            <source src="photo/salat.mp4" type="video/mp4">
+        </video>
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <h2>Eat Healthy, Live Better!</h2>
+
+                <p>
+                    Discover delicious and healthy meals
+                    made with fresh ingredients.
+                </p>
+
+                <a href="#products" class="hero-btn">
+                    Order Now
+                </a>
+
+            </div>
+
+        </section>
+
+    </div>
+
+
+  <section id="products" class="products-section">
+<!-- HEALTHY MEALS -->
+<div class="category-page meals-page">
+
+    <h2>HEALTHY MEALS</h2>
+
+    <div class="products">
+
+        <div class="chef-card" tabindex="0" >
+            <div class="chef-photo">
+                <img class="chef-food" src="photo/gjambary.jpg" alt="Stuffed Bell Peppers">
+                <div class="chef-steam" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+                <img class="chef-dome" src="photo/mmmm.png" alt="">
+            </div>
+            <div class="chef-info">
+                <h3>Shrimp Salad Bowl</h3>
+                <span>65 LYD</span>
+                <span class="add-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM7.2 14.3l.9-1.6h7.4c.8 0 1.4-.4 1.8-1l3.6-6.5A1 1 0 0 0 20 3.7H5.2l-.9-2H1v2h2l3.6 7.6-1.3 2.4C4.5 14.6 5.5 16 7 16h12v-2H7.4z"/></svg>Add to cart</span>
+            </div>
+        </div>
+
+        <div class="chef-card" tabindex="0" >
+            <div class="chef-photo">
+                <img class="chef-food" src="photo/male3.jpeg" alt="Healthy Chicken">
+                <div class="chef-steam" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+                <img class="chef-dome" src="photo/mmmm.png" alt="">
+            </div>
+            <div class="chef-info">
+                <h3>Healthy Chicken</h3>
+                <span>32 LYD</span>
+                <span class="add-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM7.2 14.3l.9-1.6h7.4c.8 0 1.4-.4 1.8-1l3.6-6.5A1 1 0 0 0 20 3.7H5.2l-.9-2H1v2h2l3.6 7.6-1.3 2.4C4.5 14.6 5.5 16 7 16h12v-2H7.4z"/></svg>Add to cart</span>
+            </div>
+        </div>
+
+        <div class="chef-card" tabindex="0">
+            <div class="chef-photo">
+                <img class="chef-food" src="photo/meeee.jpg" alt="Beef Steak &amp; Egg">
+                <div class="chef-steam" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+                <img class="chef-dome" src="photo/mmmm.png" alt="">
+            </div>
+            <div class="chef-info">
+                <h3>Beef Steak &amp; Egg</h3>
+                <span>55 LYD</span>
+                <span class="add-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM7.2 14.3l.9-1.6h7.4c.8 0 1.4-.4 1.8-1l3.6-6.5A1 1 0 0 0 20 3.7H5.2l-.9-2H1v2h2l3.6 7.6-1.3 2.4C4.5 14.6 5.5 16 7 16h12v-2H7.4z"/></svg>Add to cart</span>
+            </div>
+        </div>
+
+        <div class="chef-card" tabindex="0">
+            <div class="chef-photo">
+                <img class="chef-food" src="photo/ssss.jpg" alt="Chicken Lettuce Wraps">
+                <div class="chef-steam" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+                <img class="chef-dome" src="photo/mmmm.png" alt="">
+            </div>
+            <div class="chef-info">
+                <h3>Chicken Lettuce Wraps</h3>
+                <span>38 LYD</span>
+                <span class="add-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM7.2 14.3l.9-1.6h7.4c.8 0 1.4-.4 1.8-1l3.6-6.5A1 1 0 0 0 20 3.7H5.2l-.9-2H1v2h2l3.6 7.6-1.3 2.4C4.5 14.6 5.5 16 7 16h12v-2H7.4z"/></svg>Add to cart</span>
+            </div>
+        </div>
+
+    </div>
+</div>
+<div class="category-page snacks-page">
+    <h2>SNACKS</h2>
+
+    <div class="products">
+
+        <div class="arch-item" tabindex="0">
+            <div class="arch-card">
+                <div class="arch-photo">
+                    <img src="photo/cake3.jpeg" alt="Healthy Cake">
+                    <div class="arch-curtain"><h3>Healthy Cake</h3><span class="add-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM7.2 14.3l.9-1.6h7.4c.8 0 1.4-.4 1.8-1l3.6-6.5A1 1 0 0 0 20 3.7H5.2l-.9-2H1v2h2l3.6 7.6-1.3 2.4C4.5 14.6 5.5 16 7 16h12v-2H7.4z"/></svg>Add to cart</span></div>
+                </div>
+                <svg class="arch-frame" viewBox="0 0 240 352" preserveAspectRatio="none" aria-hidden="true">
+                    <path pathLength="100" d="M1 351V120A119 119 0 0 1 239 120V351H1"/>
+                </svg>
+            </div>
+            <span class="arch-price">19 LYD</span>
+        </div>
+
+        <div class="arch-item" tabindex="0">
+            <div class="arch-card">
+                <div class="arch-photo">
+                    <img src="photo/cake2.jpeg" alt="Cake">
+                    <div class="arch-curtain"><h3>Cake</h3><span class="add-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM7.2 14.3l.9-1.6h7.4c.8 0 1.4-.4 1.8-1l3.6-6.5A1 1 0 0 0 20 3.7H5.2l-.9-2H1v2h2l3.6 7.6-1.3 2.4C4.5 14.6 5.5 16 7 16h12v-2H7.4z"/></svg>Add to cart</span></div>
+                </div>
+                <svg class="arch-frame" viewBox="0 0 240 352" preserveAspectRatio="none" aria-hidden="true">
+                    <path pathLength="100" d="M1 351V120A119 119 0 0 1 239 120V351H1"/>
+                </svg>
+            </div>
+            <span class="arch-price">18 LYD</span>
+        </div>
+
+        <div class="arch-item" tabindex="0">
+            <div class="arch-card">
+                <div class="arch-photo">
+                    <img src="photo/cake1.jpeg" alt="Healthy Pancake">
+                    <div class="arch-curtain"><h3>Healthy Pancake</h3><span class="add-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM7.2 14.3l.9-1.6h7.4c.8 0 1.4-.4 1.8-1l3.6-6.5A1 1 0 0 0 20 3.7H5.2l-.9-2H1v2h2l3.6 7.6-1.3 2.4C4.5 14.6 5.5 16 7 16h12v-2H7.4z"/></svg>Add to cart</span></div>
+                </div>
+                <svg class="arch-frame" viewBox="0 0 240 352" preserveAspectRatio="none" aria-hidden="true">
+                    <path pathLength="100" d="M1 351V120A119 119 0 0 1 239 120V351H1"/>
+                </svg>
+            </div>
+            <span class="arch-price">25 LYD</span>
+        </div>
+
+        <div class="arch-item" tabindex="0">
+            <div class="arch-card">
+                <div class="arch-photo">
+                    <img src="photo/enrge.jpg" alt="Energy Bites">
+                    <div class="arch-curtain"><h3>Energy Bites</h3><span class="add-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM7.2 14.3l.9-1.6h7.4c.8 0 1.4-.4 1.8-1l3.6-6.5A1 1 0 0 0 20 3.7H5.2l-.9-2H1v2h2l3.6 7.6-1.3 2.4C4.5 14.6 5.5 16 7 16h12v-2H7.4z"/></svg>Add to cart</span></div>
+                </div>
+                <svg class="arch-frame" viewBox="0 0 240 352" preserveAspectRatio="none" aria-hidden="true">
+                    <path pathLength="100" d="M1 351V120A119 119 0 0 1 239 120V351H1"/>
+                </svg>
+            </div>
+            <span class="arch-price">35 LYD</span>
+        </div>
+
+    </div>
+</div>
+
+<!-- DETOX -->
+<div class="category-page detox-page">
+
+    <h2>DETOX</h2>
+
+    <div class="products">
+
+        <div class="arch-item" tabindex="0">
+            <div class="arch-card">
+                <div class="arch-photo">
+                    <img src="photo/Dreamy summer detox.jpeg" alt="Orange Detox">
+                    <div class="arch-curtain"><h3>Orange & Strawberry Detox</h3><span class="add-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM7.2 14.3l.9-1.6h7.4c.8 0 1.4-.4 1.8-1l3.6-6.5A1 1 0 0 0 20 3.7H5.2l-.9-2H1v2h2l3.6 7.6-1.3 2.4C4.5 14.6 5.5 16 7 16h12v-2H7.4z"/></svg>Add to cart</span></div>
+                </div>
+                <svg class="arch-frame" viewBox="0 0 240 352" preserveAspectRatio="none" aria-hidden="true">
+                    <path pathLength="100" d="M1 351V120A119 119 0 0 1 239 120V351H1"/>
+                </svg>
+            </div>
+            <span class="arch-price">15 LYD</span>
+        </div>
+
+        <div class="arch-item" tabindex="0">
+            <div class="arch-card">
+                <div class="arch-photo">
+                    <img src="photo/ss.jpeg" alt="Strawberry Detox">
+                    <div class="arch-curtain"><h3>Peach Detox</h3><span class="add-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM7.2 14.3l.9-1.6h7.4c.8 0 1.4-.4 1.8-1l3.6-6.5A1 1 0 0 0 20 3.7H5.2l-.9-2H1v2h2l3.6 7.6-1.3 2.4C4.5 14.6 5.5 16 7 16h12v-2H7.4z"/></svg>Add to cart</span></div>
+                </div>
+                <svg class="arch-frame" viewBox="0 0 240 352" preserveAspectRatio="none" aria-hidden="true">
+                    <path pathLength="100" d="M1 351V120A119 119 0 0 1 239 120V351H1"/>
+                </svg>
+            </div>
+            <span class="arch-price">17 LYD</span>
+        </div>
+
+        <div class="arch-item" tabindex="0">
+            <div class="arch-card">
+                <div class="arch-photo">
+                    <img src="photo/detox1.jpg" alt="Mint Detox">
+                    <div class="arch-curtain"><h3>Mint Detox</h3><span class="add-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM7.2 14.3l.9-1.6h7.4c.8 0 1.4-.4 1.8-1l3.6-6.5A1 1 0 0 0 20 3.7H5.2l-.9-2H1v2h2l3.6 7.6-1.3 2.4C4.5 14.6 5.5 16 7 16h12v-2H7.4z"/></svg>Add to cart</span></div>
+                </div>
+                <svg class="arch-frame" viewBox="0 0 240 352" preserveAspectRatio="none" aria-hidden="true">
+                    <path pathLength="100" d="M1 351V120A119 119 0 0 1 239 120V351H1"/>
+                </svg>
+            </div>
+            <span class="arch-price">13 LYD</span>
+        </div>
+
+        <div class="arch-item" tabindex="0">
+            <div class="arch-card">
+                <div class="arch-photo">
+                    <img src="photo/mangdetox.png" alt="Mango Smoothie">
+                    <div class="arch-curtain"><h3>Mango Smoothie</h3><span class="add-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM7.2 14.3l.9-1.6h7.4c.8 0 1.4-.4 1.8-1l3.6-6.5A1 1 0 0 0 20 3.7H5.2l-.9-2H1v2h2l3.6 7.6-1.3 2.4C4.5 14.6 5.5 16 7 16h12v-2H7.4z"/></svg>Add to cart</span></div>
+                </div>
+                <svg class="arch-frame" viewBox="0 0 240 352" preserveAspectRatio="none" aria-hidden="true">
+                    <path pathLength="100" d="M1 351V120A119 119 0 0 1 239 120V351H1"/>
+                </svg>
+            </div>
+            <span class="arch-price">18 LYD</span>
+        </div>
+
+    </div>
+</div>
+</section>
+
+
+<!-- GOAL -->
+<section class="goal-section">
+
+    <h2>What's your goal?</h2>
+    <p class="goal-sub">Pick one and watch a quick tip</p>
+
+    <input type="radio" name="goal" id="goal-light">
+    <input type="radio" name="goal" id="goal-energy">
+    <input type="radio" name="goal" id="goal-water">
+
+    <div class="goal-buttons">
+
+        <label for="goal-light">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8 5-14 14-14 0 9-6 14-14 14zM5 19c3-5 6-8 9-10"/></svg>
+            <strong>Eat lighter</strong>
+            <small>Light &amp; balanced</small>
+        </label>
+
+        <label for="goal-energy">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3L5 13h6l-1 8 8-10h-6z"/></svg>
+            <strong>More energy</strong>
+            <small>Protein &amp; power</small>
+        </label>
+
+        <label for="goal-water">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.500 6 11a6 6 0 0 1-12 0c0-4.500 6-11 6-11zM9.500 14a2.500 2.500 0 0 0 2 2.400"/></svg>
+            <strong>Hydration</strong>
+            <small>Fresh &amp; detox</small>
+        </label>
+
+    </div>
+
+    <div class="goal-panel panel-light">
+        <video src="photo/caloriss.mp4" controls playsinline preload="metadata"></video>
+        <div class="goal-meal">
+            <img src="photo/ssss.jpg" alt="Chicken Lettuce Wraps">
+            <div><strong>Chicken Lettuce Wraps</strong><span>38 LYD</span></div>
+        </div>
+    </div>
+
+    <div class="goal-panel panel-energy">
+        <video src="photo/brotein.mp4" controls playsinline preload="metadata"></video>
+        <div class="goal-meal">
+            <img src="photo/meeee.jpg" alt="Beef Steak &amp; Egg">
+            <div><strong>Beef Steak &amp; Egg</strong><span>55 LYD</span></div>
+        </div>
+    </div>
+
+    <div class="goal-panel panel-water">
+        <video src="photo/detox.mp4" controls playsinline preload="metadata"></video>
+        <div class="goal-meal">
+            <img src="photo/detox1.jpg" alt="Mint Detox">
+            <div><strong>Mint Detox</strong><span>13 LYD</span></div>
+        </div>
+    </div>
+
+</section>
+
+<!-- الصوت فقط -->
+<script>
+document.querySelectorAll('input[name="goal"]').forEach(function (input) {
+    input.addEventListener('change', function () {
+        document.querySelectorAll('.goal-panel video').forEach(function (v) {
+            v.pause();
+            v.currentTime = 0;
+        });
+        document.querySelector('.panel-' + input.id.replace('goal-', '') + ' video')
+            .play().catch(function () {});
+    });
+});
+</script>
+    <!-- Preparation Showcase -->
+
+<section id="preparation" class="prep-section">
+        <div class="prep-layout">
+
+            <div class="prep-stage">
+
+                <div class="prep-text">
+                    <h2>HEALTHY FOOD</h2>
+                    <p>Discover how your favorite healthy meals are prepared.</p>
+                </div>
+
+                <div class="video-track" id="video-track">
+
+                    <label for="dish1" class="video-card" id="v1">
+                        <video muted loop autoplay playsinline>
+                            <source src="photo/zabady.mp4" type="video/mp4">
+                        </video>
+                    </label>
+
+                    <label for="dish2" class="video-card" id="v2">
+                        <video muted loop autoplay playsinline>
+                            <source src="photo/dish2.mp4" type="video/mp4">
+                        </video>
+                    </label>
+
+                    <label for="dish3" class="video-card" id="v3">
+                        <video muted loop autoplay playsinline>
+                            <source src="photo/dish3.mp4" type="video/mp4">
+                        </video>
+                    </label>
+
+                    <label for="dish4" class="video-card" id="v4">
+                        <video muted loop autoplay playsinline>
+                            <source src="photo/dish4.mp4" type="video/mp4">
+                        </video>
+                    </label>
+
+                    <label for="dish5" class="video-card" id="v5">
+                        <video muted loop autoplay playsinline>
+                            <source src="photo/dish5.mp4" type="video/mp4">
+                        </video>
+                    </label>
+
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Why MOREENA Section -->
+    <section id="why" class="why-section">
+
+        <span class="why-tag">FRESH & NATURAL</span>
+
+        <h2>WHY CHOOSE MOREENA?</h2>
+
+        <div class="why-cards">
+
+            <div class="why-card">
+                <div class="why-badge">01</div>
+                <h3>100% Organic</h3>
+            </div>
+
+            <div class="why-card">
+                <div class="why-badge">02</div>
+                <h3>Prepared Daily</h3>
+            </div>
+
+            <div class="why-card">
+                <div class="why-badge">03</div>
+                <h3>Balanced Nutrition</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+<footer class="moreena-footer">
+
+    <div class="footer-container">
+
+        <!-- Column 1 -->
+        <div class="footer-column">
+            <h4>MOREENA | Healthy Store</h4>
+            <p>Fresh & Healthy Meals, Snacks & Detox</p>
+            <p>Prepared Daily with Love</p>
+        </div>
+
+        <!-- Column 2 -->
+        <div class="footer-column">
+            <h4>Our Branches in Tripoli</h4>
+            <p>Fresh food, healthy mood</p>
+            <p>Healthy meals for everyone</p>
+        </div>
+
+        <!-- Column 3 -->
+        <div class="footer-column">
+            <h4>Contact Us</h4>
+            <p>📍 Tripoli, Libya</p>
+
+            <div class="footer-social">
+                <a href="#">TikTok</a>
+                <span>|</span>
+                <a href="#">Snapchat</a>
+                <span>|</span>
+                <a href="#">Facebook</a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 MOREENA Healthy Store. All Rights Reserved.</p>
+    </div>
+ <div class="footer-bottom" id="contact"></div>
+</footer>
+</body>
+</html>
